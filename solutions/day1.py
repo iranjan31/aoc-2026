@@ -5,7 +5,7 @@ This will cover solutions for the following 2 problems.
 
 Problem 1: Find the product of the 3 most common IDs in a given list
 
-Problem 2:
+Problem 2: Find the product of the 3 least common IDs in a given list
 '''
 
 import utils
@@ -57,6 +57,7 @@ def main():
 
     problem2_answer = problem_two(file_input)
     print(f'The Answer to Problem 2 on Day 1 is: {problem2_answer}')
+
 
 if __name__ == '__main__':
     main()
